@@ -1,0 +1,123 @@
+/* --- RESET Y VARIABLES GLOBALES --- */
+:root {
+  /* Paleta Urbana / Premium */
+  --bg-dark: #0a0a0a;
+  --bg-darker: #050505;
+  --bg-card: #141414;
+  
+  --text-main: #f5f5f5;
+  --text-muted: #a3a3a3;
+  
+  --gold-primary: #d4af37;
+  --gold-light: #f3e5ab;
+  --gold-dark: #997a00;
+  
+  --accent-red: #c92a2a; /* Para algún toque llamativo si es necesario */
+
+  /* Tipografías */
+  --font-heading: 'Bebas Neue', sans-serif;
+  --font-serif: 'Playfair Display', serif;
+  --font-body: 'Inter', sans-serif;
+
+  /* Espaciados */
+  --section-padding: 6rem 2rem;
+  --max-width: 1200px;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-body);
+  background-color: var(--bg-dark);
+  color: var(--text-main);
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+
+/* Tipografía global */
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  font-weight: 400; /* Bebas suele funcionar bien en normal */
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+  transition: all 0.3s ease;
+}
+
+ul {
+  list-style: none;
+}
+
+/* Contenedor principal */
+.container {
+  max-width: var(--max-width);
+  margin: 0 auto;
+}
+
+/* Botones genéricos */
+.btn-primary {
+  display: inline-block;
+  background-color: var(--gold-primary);
+  color: var(--bg-darker);
+  font-family: var(--font-heading);
+  font-size: 1.2rem;
+  padding: 1rem 2.5rem;
+  letter-spacing: 2px;
+  border: 2px solid var(--gold-primary);
+  border-radius: 4px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-transform: uppercase;
+}
+
+.btn-primary:hover {
+  background-color: transparent;
+  color: var(--gold-primary);
+  box-shadow: 0 0 15px rgba(212, 175, 55, 0.3);
+}
+
+.btn-outline {
+  display: inline-block;
+  background-color: transparent;
+  color: var(--text-main);
+  font-family: var(--font-heading);
+  font-size: 1.2rem;
+  padding: 1rem 2.5rem;
+  letter-spacing: 2px;
+  border: 2px solid var(--text-main);
+  border-radius: 4px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-transform: uppercase;
+}
+
+.btn-outline:hover {
+  background-color: var(--text-main);
+  color: var(--bg-dark);
+}
+
+/* Scrollbar personalizada */
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background: var(--bg-darker);
+}
+::-webkit-scrollbar-thumb {
+  background: #333;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--gold-primary);
+}
